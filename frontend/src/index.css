@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Deep Luxury Green #041A14 */
+    --background: 164 73% 6%;
+    /* Soft Off-White #F4F3EF */
+    --foreground: 48 20% 95%;
+
+    /* Dark Forest Green #03100C */
+    --card: 166 68% 4%;
+    --card-foreground: 48 20% 95%;
+
+    --popover: 166 68% 4%;
+    --popover-foreground: 48 20% 95%;
+
+    /* Premium Gold #D4AF37 */
+    --primary: 46 65% 52%;
+    --primary-foreground: 164 73% 6%;
+
+    /* Muted Grey #7A7A7A */
+    --secondary: 0 0% 48%;
+    --secondary-foreground: 48 20% 95%;
+
+    --muted: 166 68% 10%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 46 65% 52%;
+    --accent-foreground: 164 73% 6%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 46 65% 20%; /* Dark Gold Border */
+    --input: 166 68% 10%;
+    --ring: 46 65% 52%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 164 73% 6%;
+    --foreground: 48 20% 95%;
+    --card: 166 68% 4%;
+    --card-foreground: 48 20% 95%;
+    --popover: 166 68% 4%;
+    --popover-foreground: 48 20% 95%;
+    --primary: 46 65% 52%;
+    --primary-foreground: 164 73% 6%;
+    --secondary: 0 0% 48%;
+    --secondary-foreground: 48 20% 95%;
+    --muted: 166 68% 10%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 46 65% 52%;
+    --accent-foreground: 164 73% 6%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 46 65% 20%;
+    --input: 166 68% 10%;
+    --ring: 46 65% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-primary;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--primary) / 0.5);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary));
+}
+
+/* AOS Customization */
+[data-aos] {
+  pointer-events: none;
+}
+[data-aos].aos-animate {
+  pointer-events: auto;
+}
